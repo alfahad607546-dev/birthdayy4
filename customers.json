@@ -1,0 +1,181 @@
+{
+  "devMock": true,
+  "records": [
+    {
+      "schemaVersion": 4,
+      "websiteId": "site_6ea20978c4b4a94a",
+      "publicSlug": "verceluser-e728aba8",
+      "editTokenHash": "fd91e94c0ff2799348f9c7173aa1ae5a98d9c5d8f1fc61dbfe12f1daea87929b",
+      "personName": "VercelUser",
+      "partnerName": "Creator",
+      "personalDetails": {
+        "personName": "VercelUser",
+        "partnerName": "Creator"
+      },
+      "cards": [
+        {
+          "id": "wish",
+          "heading": "Wish Heading",
+          "message": "Happy Birthday!",
+          "secondaryMessage": "",
+          "signature": ""
+        },
+        {
+          "id": "you",
+          "heading": "You Heading",
+          "message": "You shine!",
+          "secondaryMessage": "",
+          "signature": ""
+        }
+      ],
+      "cardTheme": {
+        "presetId": "emerald-elegance",
+        "primaryColor": "#064e3b"
+      },
+      "proposal": {
+        "questionHeading": "Will You Be Mine Forever?",
+        "description": "Every moment with you is a beautiful memory. Shall we create a lifetime of happiness together?",
+        "yesButtonText": "YES, FOREVER ❤️",
+        "noButtonText": "NO",
+        "celebrationHeading": "You Said YES!",
+        "celebrationMessage": "Our forever begins today. Here's to a lifetime of love and happiness!"
+      },
+      "photos": [
+        {
+          "slotIndex": 0,
+          "frameId": "fm-1",
+          "zoneId": "first-memories",
+          "zoneTitle": "OUR FIRST MEMORIES",
+          "title": "Memory 01",
+          "assetKey": "photo-01",
+          "url": "/api/media/verceluser-e728aba8/photo-01?v=mxfm6v7j",
+          "fileName": "v.png",
+          "mimeType": "image/png",
+          "size": 16,
+          "uploadedAt": "2026-12-09T04:14:51.791Z"
+        },
+        {
+          "slotIndex": 1,
+          "frameId": "fm-2",
+          "zoneId": "first-memories",
+          "zoneTitle": "OUR FIRST MEMORIES",
+          "title": "Memory 02",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 2,
+          "frameId": "lm-1",
+          "zoneId": "little-moments",
+          "zoneTitle": "LITTLE MOMENTS",
+          "title": "Memory 03",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 3,
+          "frameId": "lm-2",
+          "zoneId": "little-moments",
+          "zoneTitle": "LITTLE MOMENTS",
+          "title": "Memory 04",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 4,
+          "frameId": "fp-1",
+          "zoneId": "favourite-photos",
+          "zoneTitle": "FAVOURITE PHOTOS",
+          "title": "Memory 05",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 5,
+          "frameId": "fp-2",
+          "zoneId": "favourite-photos",
+          "zoneTitle": "FAVOURITE PHOTOS",
+          "title": "Memory 06",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 6,
+          "frameId": "sd-1",
+          "zoneId": "special-days",
+          "zoneTitle": "SPECIAL DAYS",
+          "title": "Memory 07",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 7,
+          "frameId": "sd-2",
+          "zoneId": "special-days",
+          "zoneTitle": "SPECIAL DAYS",
+          "title": "Memory 08",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 8,
+          "frameId": "fv-1",
+          "zoneId": "forever-memories",
+          "zoneTitle": "FOREVER MEMORIES",
+          "title": "Memory 09",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        },
+        {
+          "slotIndex": 9,
+          "frameId": "fv-2",
+          "zoneId": "forever-memories",
+          "zoneTitle": "FOREVER MEMORIES",
+          "title": "Memory 10",
+          "assetKey": null,
+          "url": null,
+          "fileName": null,
+          "mimeType": null,
+          "size": 0,
+          "uploadedAt": null
+        }
+      ],
+      "portrait": null,
+      "music": null,
+      "createdAt": "2026-12-09T04:14:51.775Z",
+      "updatedAt": "2026-12-09T04:14:51.775Z"
+    }
+  ]
+}
